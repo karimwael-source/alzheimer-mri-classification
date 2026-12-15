@@ -1,0 +1,24 @@
+{
+  "model": "lbpglcm_rf",
+  "scheme": "split_subject",
+  "seed": 42,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.1",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu"
+  },
+  "best_params": {
+    "clf__max_depth": 20,
+    "clf__min_samples_leaf": 5
+  },
+  "cv_macro_f1": 0.529433065216784,
+  "val_macro_f1": 0.4795522031637605,
+  "cv": "StratifiedGroupKFold(5) by subject",
+  "n_features": 283,
+  "train_time_s": 44.71111273765564,
+  "inference_ms_per_image": 0.17176544474017236,
+  "model_size_mb": 21.572096
+}

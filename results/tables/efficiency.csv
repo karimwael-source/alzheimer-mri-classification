@@ -1,0 +1,9 @@
+model,scheme,train_time_s,inference_ms_per_image,model_size_mb,hyperparameters
+lbpglcm_rf,split_image,45.398,0.156,42.03,"{'clf__max_depth': None, 'clf__min_samples_leaf': 1}"
+lbpglcm_rf,split_subject,44.711,0.172,21.572,"{'clf__max_depth': 20, 'clf__min_samples_leaf': 5}"
+lbpglcm_svm,split_image,168.033,0.93,8.425,"{'clf__C': 100, 'clf__gamma': 'scale'}"
+lbpglcm_svm,split_subject,144.862,0.789,8.066,"{'clf__C': 1, 'clf__gamma': 'scale'}"
+resnet18_finetune,split_image,3265.156,16.34,44.793,best_epoch=10
+resnet18_finetune,split_subject,1442.873,17.5,44.793,best_epoch=3
+resnet18frozen_logreg,split_image,7.496,,44.72,{'clf__C': 0.1}
+resnet18frozen_logreg,split_subject,7.215,,44.72,{'clf__C': 0.001}

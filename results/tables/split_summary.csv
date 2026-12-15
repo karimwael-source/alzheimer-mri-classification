@@ -1,0 +1,7 @@
+scheme,partition,images,subjects,Mild_Demented,Moderate_Demented,Non_Demented,Very_Mild_Demented
+split_subject,train,4480,140,640,32,2240,1568
+split_subject,val,928,29,128,0,480,320
+split_subject,test,992,31,128,32,480,352
+split_image,train,4480,200,627,45,2240,1568
+split_image,val,960,198,134,10,480,336
+split_image,test,960,200,135,9,480,336

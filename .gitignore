@@ -1,0 +1,16 @@
+# Trained model weights: 45 MB for the ResNet-18 checkpoint, ~8 MB per .pkl.
+# Rebuilt by ./run_all.sh (see README: "What is (and is not) in this repository").
+models/
+*.pt
+*.pkl
+
+# Image data, raw manifests, cached features and data/splits.csv. All rebuilt from the
+# pinned dataset revision by src/download_data.py, audit_data.py, make_splits.py, features.py.
+data/
+
+# Python / editor cruft
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store

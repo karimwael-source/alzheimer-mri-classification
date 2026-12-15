@@ -1,0 +1,20 @@
+{
+  "model": "resnet18frozen_logreg",
+  "scheme": "split_image",
+  "seed": 42,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.1",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu"
+  },
+  "best_params": {
+    "clf__C": 0.1
+  },
+  "cv_macro_f1": 0.6584731144110838,
+  "train_time_s": 7.495673656463623,
+  "model_size_mb": 44.719577,
+  "note": "size includes frozen ResNet-18 backbone (44.7 MB)"
+}

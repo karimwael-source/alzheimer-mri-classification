@@ -1,0 +1,19 @@
+,value
+n_images,6400
+formats,JPEG:6400
+modes,L:6400
+sizes,128x128:6400
+exact_duplicate_groups,0
+images_in_exact_duplicate_groups,0
+exact_duplicate_groups_with_conflicting_labels,0
+median_nearest_neighbour_correlation,0.9933
+min_nearest_neighbour_correlation,0.9873
+nearest_neighbour_has_different_label,0
+nearest_neighbour_in_other_provider_split,2049
+similarity_groups(corr>=0.98),200
+group_sizes,32:200
+groups_with_mixed_labels,0
+groups_per_class,Mild_Demented:28; Moderate_Demented:2; Non_Demented:100; Very_Mild_Demented:70
+images_with_nonblack_border(mean>10),0
+near_empty_images(fg<5%),0
+patient_identifiers_available,no

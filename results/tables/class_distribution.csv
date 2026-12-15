@@ -1,0 +1,5 @@
+cls,n,mean_intensity,std_intensity,brain_fraction,percent
+Mild_Demented,896,66.694,79.707,0.504,14.0
+Moderate_Demented,64,68.805,82.164,0.504,1.0
+Non_Demented,3200,73.523,84.497,0.504,50.0
+Very_Mild_Demented,2240,69.318,81.432,0.504,35.0
